@@ -1,11 +1,11 @@
-# AI Motorcycle / EasyRide Safety Case
+# PUI89 AI Step-Through Scooter — Safety Case
 
 **Review date:** 8 November 2026  
 **Status:** Preliminary concept and software-design safety record. This is not a vehicle safety approval, roadworthiness assessment, certification, or proof of safe operation.
 
 ## 1. Safety objective and intended boundary
 
-PUI89 AI Motorcycle / EasyRide is a human-centred, inclusive two-wheel mobility concept with potential advisory software. The current work is documentation, software research, and synthetic/simulation-oriented evaluation.
+PUI89 AI Step-Through Scooter is the canonical product identity for this human-centred, inclusive two-wheel step-through mobility concept with potential advisory software. AI Motorcycle and EasyRide are legacy names only. The current work is documentation, software research, and synthetic/simulation-oriented evaluation.
 
 - The rider remains in control and retains responsibility for operation.
 - AI outputs are advisory only and must never be represented as a substitute for rider judgement, training, protective equipment, conventional vehicle safety systems, or applicable law.
@@ -69,7 +69,7 @@ Any future physical prototype or rider study requires a separate approved plan, 
 - Existing safety and vehicle-intelligence documents define advisory-only boundaries and evidence labels.
 - This review records motorcycle-specific hazards and validation gates; it does not demonstrate that the controls have been implemented or tested.
 - No physical motorcycle, rider trial, road test, braking/traction test, battery test, environmental test, or independent certification is evidenced by this document.
-- The EasyRide design brief is a concept; dimensions, mass, handling, load capacity, durability, and inclusive suitability remain unvalidated.
+- The PUI89 AI Step-Through Scooter design brief is a concept; dimensions, mass, handling, load capacity, durability, and inclusive suitability remain unvalidated.
 
 ## 6. Release gate
 

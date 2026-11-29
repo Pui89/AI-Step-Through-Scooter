@@ -70,6 +70,26 @@ AI must **not** command steering, throttle or braking. Flood-risk alerts are adv
 
 **Next evidence gate:** define rider use cases, vehicle architecture, sensor placement, operating limits, hazard analysis and measurable acceptance criteria before a prototype is selected or built.
 
+## Paper 2 — Predictive Mobility Research Focus
+
+**Proposed research title:** *Action-Conditioned Hybrid World Models for Predictive Mobility in Two-Wheelers*
+
+This research direction is intended to investigate five connected areas:
+
+1. **Action-Conditioned Hybrid World Models** — combine learned state representations with physics-informed two-wheeler dynamics to predict possible future states under alternative rider actions.
+2. **Predictive Mobility for Two-Wheelers** — estimate short-term future motion, trajectory and mobility changes in dynamic road environments.
+3. **Multimodal Perception and Vehicle Dynamics** — study temporal fusion of road-scene imagery, IMU measurements, available vehicle-state signals and environmental context.
+4. **Uncertainty-Aware Future-State Prediction** — estimate predictive uncertainty, identify unfamiliar or incomplete observations, and abstain from unreliable advice.
+5. **AI-Based Predictive Rider Assistance for Two-Wheelers** — investigate concise, human-centred warnings and decision support while the rider retains full vehicle control.
+
+**Research boundary:** the product concept follows a petrol-primary Mild Hybrid direction; Paper 2 focuses on predictive AI and mobility modelling, not on claiming a new hybrid powertrain. AI outputs are advisory only. Autonomous steering, throttle, braking and balance control are excluded.
+
+**Evidence status:** proposed research focus only. These are research questions and candidate contributions, not implemented capabilities, validated performance or proven novelty. Novelty must be established through current literature review and comparative experiments.
+
+**Research resource policy:** software, models, pretrained weights, datasets, images and dependencies must pass the project's Commercial-Use-Only review before use. Free access alone is not evidence of commercial permission. Resources with unclear provenance, non-commercial restrictions or Chinese origin are excluded. No candidate is approved for actual use until its complete licence and provenance chain is verified.
+
+**Research document:** [Paper 2 — English proposal](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.md) · [ข้อเสนอวิจัยภาษาไทย](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.th.md)
+
 ## Product documentation
 
 - [Step-Through Scooter concept illustration](docs/PUI89_AI_STEP_THROUGH_SCOOTER_CONCEPT.svg)

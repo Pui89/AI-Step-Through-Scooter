@@ -383,3 +383,22 @@ A camera is optional and must not distract the rider; recording requires privacy
 The canonical product is **PUI89 AI Step-Through Scooter**: a rider-first two-wheel step-through concept with flat-floor/easy-mounting design intent. AI features are advisory only; no autonomous steering, throttle or braking is claimed. Powertrain, energy architecture, sensor configuration and exact hardware remain open research decisions. Verified prototype cost is **TBD** until a defined removable research-kit configuration, exact parts, origin evidence and dated quotations are recorded.
 
 See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+
+## Responsible Product Design
+
+PUI89 AI Step-Through Scooter is a rider-first two-wheel concept. AI assistance remains advisory and must not take control away from the rider.
+
+- The rider retains direct control of handlebar, throttle and braking. No autonomous riding or remote vehicle control is claimed.
+- Warnings should be concise, timely and understandable, without overloading or distracting the rider; the rider decides how to respond.
+- Communicate unknown road, weather and water conditions. Unknown water conditions mean **unknown — do not enter**; an alert is not proof of waterproofing or wading capability.
+- AI must not bypass or replace OEM braking, lighting, stability or other required safety systems.
+- Step-through ergonomics, passenger/payload ideas, range, water resistance and road performance remain design targets until appropriately tested.
+
+| Evidence area | Current status | Evidence required |
+|---|---|---|
+| Responsible requirements | DOCUMENTED | This README and linked rider-control/safety requirements |
+| Feature implementation | NOT YET VERIFIED | Traceable scooter-interface and alert implementation evidence |
+| Feature testing | NOT YET VERIFIED | Recorded bench, controlled-riding and human-factors test results |
+
+Concept artwork, requirements or simulation alone do not establish IMPLEMENTED or TESTED.

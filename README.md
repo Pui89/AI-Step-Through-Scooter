@@ -88,7 +88,8 @@ This research direction is intended to investigate five connected areas:
 
 **Research resource policy:** software, models, pretrained weights, datasets, images and dependencies must pass the project's Commercial-Use-Only review before use. Free access alone is not evidence of commercial permission. Resources with unclear provenance, non-commercial restrictions or Chinese origin are excluded. No candidate is approved for actual use until its complete licence and provenance chain is verified.
 
-**Research document:** [Paper 2 — English proposal](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.md) · [ข้อเสนอวิจัยภาษาไทย](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.th.md)
+**Research document:** [Paper 2 — English proposal](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.md) · [ข้อเสนอวิจัยภาษาไทย](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.th.md)  
+**Model & dataset acquisition register:** [English](docs/PAPER_2_MODEL_DATASET_ACQUISITION_REGISTER.md) · [ภาษาไทย](docs/PAPER_2_MODEL_DATASET_ACQUISITION_REGISTER.th.md) — screening only; no model, checkpoint or dataset is approved for actual use.
 
 ## Product documentation
 

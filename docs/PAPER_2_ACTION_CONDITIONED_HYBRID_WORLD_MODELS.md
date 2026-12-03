@@ -45,6 +45,40 @@ The first study should use controlled or appropriately licensed datasets and cle
 
 **Metrics:** position/trajectory error, velocity and heading error, horizon-wise error, uncertainty calibration, prediction-interval coverage, out-of-distribution detection, false-alert/abstention behaviour, inference latency and memory use. Report repeated trials, confidence intervals and appropriate statistical comparisons.
 
+### 5A. Proposed AI model architecture and model roles
+
+The following is a focused research architecture for the real-world information available from a two-wheel step-through scooter. It is a proposed design, not an implemented or validated scooter capability.
+
+| Component / candidate | Research role | Selection |
+|---|---|---|
+| DINOv2 visual encoder | Extract road-scene and surface features from RGB frames | Reuse the existing candidate; verify exact checkpoint provenance and commercial rights before use |
+| MLP sensor-fusion head | Combine visual features with synchronised IMU, vehicle-state and rider-action features | Core candidate; train from scratch if appropriate |
+| GRU action-conditioned temporal model | Predict future latent/vehicle states from observation history and rider-action inputs | **Primary temporal model candidate** |
+| Physics-based two-wheeler dynamics | Apply a documented vehicle-motion model and physical consistency constraints to predictions | Required hybrid component; parameters must be measured or explicitly treated as assumptions |
+| Deep Ensembles | Estimate predictive variability across independently trained models | Uncertainty comparison candidate |
+| Conformal Prediction | Calibrate prediction intervals using a separate calibration set | Calibration method; not a standalone predictive model |
+| LSTM, TCN and Transformer Encoder | Compare alternative temporal sequence models against the GRU | Optional comparison baselines; do not deploy all by default |
+
+**Proposed data flow:** RGB frames → DINOv2 features; timestamped IMU and available vehicle signals → normalised sensor features; rider-control observations → action vector; MLP → fused representation; GRU → action-conditioned future-state prediction; physics component → consistency check or hybrid correction; uncertainty methods → calibrated confidence/interval and abstention decision; advisory layer → concise rider information.
+
+**Action representation:** define only signals that can be lawfully and safely observed and synchronised on the selected test platform. Candidate channels may include throttle input, brake input and handlebar/steering angle where instrumented and available. Do not assume these signals are exposed by a production scooter or write to vehicle-control networks. Missing channels must be explicitly masked and reported.
+
+**Prediction targets:** select measurable short-horizon quantities, such as planar position/displacement, longitudinal and lateral velocity, heading/yaw rate and, where a suitable IMU/reference system exists, roll/lean state. Do not infer unmeasured road-water depth, tyre friction or safe crossing capability.
+
+**Minimum comparison matrix:**
+- Physics-only baseline.
+- GRU sequence model without action conditioning.
+- GRU with action conditioning.
+- Hybrid physics + GRU without action conditioning.
+- Proposed action-conditioned hybrid physics + GRU.
+- Optional LSTM, TCN and Transformer replacements under the same data split and compute budget.
+
+**Ablations:** remove visual features; remove IMU/vehicle-state inputs; remove rider-action inputs; remove physics constraints; remove uncertainty estimation. Keep route/session-level train/validation/test separation to reduce leakage. Report performance by prediction horizon and operating condition, not only a pooled average.
+
+**Implementation sequence:** (1) define signal schema, units, timestamps and data-quality rules; (2) establish a physics-only baseline; (3) train and evaluate a GRU baseline; (4) add action conditioning; (5) integrate and validate the physics component; (6) evaluate uncertainty calibration and abstention; (7) profile latency, memory, energy and thermal behaviour on available local hardware. Do not download or use a pretrained checkpoint, dataset or dependency until its exact provenance and commercial-use rights pass the project review.
+
+**Research boundary:** these model names identify candidate methods, not approved pretrained weights or proof of compatibility. GRU/MLP and comparison models may be developed from scratch using reviewed tools. Deep Ensembles and Conformal Prediction are evaluation/uncertainty methods, not substitutes for the predictive model. No model should be described as running on the scooter until integration and on-device tests are evidenced.
+
 ### 6. Commercial-Use-Only resource policy
 
 No software, model, pretrained weight, dataset, image, benchmark asset or dependency may be used until its exact version and rights have been reviewed.

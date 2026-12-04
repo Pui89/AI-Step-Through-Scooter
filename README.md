@@ -384,3 +384,16 @@ A camera is optional and must not distract the rider; recording requires privacy
 The canonical product is **PUI89 AI Step-Through Scooter**: a rider-first two-wheel step-through concept with flat-floor/easy-mounting design intent. AI features are advisory only; no autonomous steering, throttle or braking is claimed. Powertrain, energy architecture, sensor configuration and exact hardware remain open research decisions. Verified prototype cost is **TBD** until a defined removable research-kit configuration, exact parts, origin evidence and dated quotations are recorded.
 
 See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+## Reinforcement Learning & Research Links
+
+**Status: proposed simulation research direction only.** No scooter-specific Hugging Face RL resource has yet been verified. The initial research path is a local two-wheeler dynamics simulation to study warning timing, hazard-priority selection and uncertainty-aware rider assistance. The rider retains full control; RL must never command steering, throttle or braking.
+
+- [Hugging Face — Reinforcement Learning resources](https://huggingface.co/learn/deep-rl-course/unit0/introduction) — learning material, not an approved product model or dataset.
+- [PUI89-Research — six-project Q1 publication programme](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+- [End-to-end research plans](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication/end-to-end)
+- [Paper 2 — Action-Conditioned Hybrid World Models for Predictive Mobility in Two-Wheelers](docs/PAPER_2_ACTION_CONDITIONED_HYBRID_WORLD_MODELS.md)
+- [Paper 2 — model and dataset acquisition register](docs/PAPER_2_MODEL_DATASET_ACQUISITION_REGISTER.md)
+
+**Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.

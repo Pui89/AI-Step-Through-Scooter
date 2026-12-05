@@ -418,3 +418,15 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 - [Thai Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.th.md)
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
+
+## 2027–2028 engineering upgrade direction
+
+The product direction is a practical, easy-to-ride **petrol-primary Mild Hybrid step-through scooter with electric assist**—not a battery-electric-only scooter. Priorities are rider-friendly step-through ergonomics, durable and serviceable mechanical systems, road/flood hazard perception, uncertainty-aware water-depth estimation, rider alerts, water-ingress protection, corrosion resistance and low-maintenance operation for resource-limited markets. The proposed 20 cm water-wading target is a design/validation target only, not a verified safe wading capability.
+
+AI remains advisory and must not autonomously command steering, throttle or braking. The mild-hybrid topology, battery, motor, sealing, thermal behaviour and service procedures require engineering trade-offs and controlled tests. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed.
+
+## 2027–2028 engineering upgrade direction
+
+The product direction is a practical, easy-to-ride **petrol-primary Mild Hybrid step-through scooter with electric assist**—not a battery-electric-only scooter. Priorities are rider-friendly step-through ergonomics, durable and serviceable mechanical systems, road/flood hazard perception, uncertainty-aware water-depth estimation, rider alerts, water-ingress protection, corrosion resistance and low-maintenance operation for resource-limited markets. The proposed 20 cm water-wading target is a design/validation target only, not a verified safe wading capability.
+
+AI remains advisory and must not autonomously command steering, throttle or braking. The mild-hybrid topology, battery, motor, sealing, thermal behaviour and service procedures require engineering trade-offs and controlled tests. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed.

@@ -419,14 +419,17 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
 
-## 2027–2028 engineering upgrade direction
+## 2027–2028 Unified System Upgrade
 
-The product direction is a practical, easy-to-ride **petrol-primary Mild Hybrid step-through scooter with electric assist**—not a battery-electric-only scooter. Priorities are rider-friendly step-through ergonomics, durable and serviceable mechanical systems, road/flood hazard perception, uncertainty-aware water-depth estimation, rider alerts, water-ingress protection, corrosion resistance and low-maintenance operation for resource-limited markets. The proposed 20 cm water-wading target is a design/validation target only, not a verified safe wading capability.
+### Shared PUI89 engineering systems
+Use the common 12-system architecture: multimodal perception; evidence-grounded world model; calibrated uncertainty and abstention; predictive intelligence; adaptive planning; independent safety and verification; fault detection and recovery; energy intelligence; human–machine interaction; cybersecurity and privacy; diagnostics and maintainability; and evidence-led validation. These are shared capabilities, not additional products. Integration remains PROPOSED/SPECIFIED until implementation evidence exists.
 
-AI remains advisory and must not autonomously command steering, throttle or braking. The mild-hybrid topology, battery, motor, sealing, thermal behaviour and service procedures require engineering trade-offs and controlled tests. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed.
+### Step-Through Scooter-specific engineering priorities
+Preserve the practical, easy-to-ride petrol-primary Mild Hybrid architecture with electric assist; it is not battery-electric-only. Develop road-surface and wet-road perception, flood-hazard and water-depth estimation with uncertainty, conservative rider warnings, predictive hazard assessment, engine/electric-assist energy coordination, battery/motor thermal monitoring, water-ingress protection, corrosion resistance, durable serviceable mechanical design and low-maintenance diagnostics for resource-limited markets. The proposed 20 cm wading depth is a design/validation target only, not a verified safe capability. AI remains advisory-only and must not autonomously command steering, throttle or braking.
 
-## 2027–2028 engineering upgrade direction
+### Research topics
+- **Topic 11:** Uncertainty-Aware Multimodal Flood-Hazard Perception and Water-Depth Estimation for Risk Assessment and Adaptive Rider Assistance.
+- **Topic 12:** Action-Conditioned Hybrid World Models for Predictive Mobility in Two-Wheelers.
 
-The product direction is a practical, easy-to-ride **petrol-primary Mild Hybrid step-through scooter with electric assist**—not a battery-electric-only scooter. Priorities are rider-friendly step-through ergonomics, durable and serviceable mechanical systems, road/flood hazard perception, uncertainty-aware water-depth estimation, rider alerts, water-ingress protection, corrosion resistance and low-maintenance operation for resource-limited markets. The proposed 20 cm water-wading target is a design/validation target only, not a verified safe wading capability.
-
-AI remains advisory and must not autonomously command steering, throttle or braking. The mild-hybrid topology, battery, motor, sealing, thermal behaviour and service procedures require engineering trade-offs and controlled tests. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed.
+### Evaluation gates
+Measure water-depth estimation error and uncertainty calibration, hazard detection precision/recall, warning lead time, false-warning rate, wet-road classification, rider-alert comprehension, mild-hybrid energy use and thermal behaviour, component durability, sealing and corrosion test outcomes. Define controlled test conditions and safety limits before water-related tests; do not encourage riders to enter floodwater. The 20 cm target must not be represented as a safe crossing recommendation. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed without evidence.

@@ -428,8 +428,9 @@ Use the common 12-system architecture: multimodal perception; evidence-grounded 
 Preserve the practical, easy-to-ride petrol-primary Mild Hybrid architecture with electric assist; it is not battery-electric-only. Develop road-surface and wet-road perception, flood-hazard and water-depth estimation with uncertainty, conservative rider warnings, predictive hazard assessment, engine/electric-assist energy coordination, battery/motor thermal monitoring, water-ingress protection, corrosion resistance, durable serviceable mechanical design and low-maintenance diagnostics for resource-limited markets. The proposed 20 cm wading depth is a design/validation target only, not a verified safe capability. AI remains advisory-only and must not autonomously command steering, throttle or braking.
 
 ### Research topics
-- **Topic 11:** Uncertainty-Aware Multimodal Flood-Hazard Perception and Water-Depth Estimation for Risk Assessment and Adaptive Rider Assistance.
-- **Topic 12:** Action-Conditioned Hybrid World Models for Predictive Mobility in Two-Wheelers.
+
+- **Paper 1 (working title recovered; verify against original sent copy):** Uncertainty-Aware Multimodal Flood-Hazard Perception & Water-Depth Estimation for Risk Assessment and Adaptive Rider Assistance.
+- **Paper 2:** Action-Conditioned Hybrid World Models for Predictive Mobility in Two-Wheelers
 
 ### Evaluation gates
 Measure water-depth estimation error and uncertainty calibration, hazard detection precision/recall, warning lead time, false-warning rate, wet-road classification, rider-alert comprehension, mild-hybrid energy use and thermal behaviour, component durability, sealing and corrosion test outcomes. Define controlled test conditions and safety limits before water-related tests; do not encourage riders to enter floodwater. The 20 cm target must not be represented as a safe crossing recommendation. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed without evidence.

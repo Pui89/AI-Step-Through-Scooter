@@ -39,6 +39,14 @@ The scooter must feel approachable and confidence-inspiring for everyday riders:
 
 **Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Verify commercial-use, derivative-work, trademark and identifiable-person restrictions for each asset.
 
+## 3D Product Render — Required View
+
+**Status: PENDING — no approved 3D render asset is committed yet.**
+
+Render PUI89 AI Step-Through Scooter as a practical, easy-to-mount two-wheel step-through scooter. Keep a petrol-primary **Mild Hybrid** direction (electric assist, not electric-only). Prioritise comfortable rider ergonomics and skirt-compatible step-through access. Do not imply road testing, flood-wading ability, roadworthiness or certification.
+
+**Required views:** (1) three-quarter front hero view, (2) side profile clearly showing the step-through floorboard, and (3) powertrain/sensor packaging detail. Label *PUI89 concept / proposed design*. Add image links only after the render file is committed and provenance is recorded.
+
 ## What this product is
 
 PUI89 AI Step-Through Scooter is a **practical two-wheel step-through mobility concept**. Easy mounting, a usable step-through floorboard and rider-first controls define the product direction. AI provides information and warnings; the rider remains responsible for riding.

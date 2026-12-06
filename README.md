@@ -430,3 +430,10 @@ AI remains advisory and must not autonomously command steering, throttle or brak
 The product direction is a practical, easy-to-ride **petrol-primary Mild Hybrid step-through scooter with electric assist**—not a battery-electric-only scooter. Priorities are rider-friendly step-through ergonomics, durable and serviceable mechanical systems, road/flood hazard perception, uncertainty-aware water-depth estimation, rider alerts, water-ingress protection, corrosion resistance and low-maintenance operation for resource-limited markets. The proposed 20 cm water-wading target is a design/validation target only, not a verified safe wading capability.
 
 AI remains advisory and must not autonomously command steering, throttle or braking. The mild-hybrid topology, battery, motor, sealing, thermal behaviour and service procedures require engineering trade-offs and controlled tests. No road legality, flood safety, wading performance, fuel economy or prototype capability is claimed.
+
+
+## 4D Product Visualization — Concept Sequence
+
+![PUI89 AI Step-Through Scooter 4D time-sequenced concept visualization](docs/pui89-scooter-4d-concept-sequence.svg)
+
+This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**

@@ -37,7 +37,7 @@ The scooter must feel approachable and confidence-inspiring for everyday riders:
 
 **Evidence caption:** distinguish real reference vehicles/components, PUI89 concept renders, simulations and verified physical test results. AI is advisory; do not imply autonomous throttle, steering or braking. Do not claim roadworthiness, flood-depth capability, payload or safety performance without validation.
 
-**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Verify commercial-use, derivative-work, trademark and identifiable-person restrictions for each asset.
+**Image source & licence:** Image platforms are discovery sources only; neither is blanket-approved. Use an asset only after verifying its exact commercial-use, derivative-work and redistribution rights. Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Verify commercial-use, derivative-work, trademark and identifiable-person restrictions for each asset.
 
 ## 3D Product Render — Required View
 

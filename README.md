@@ -444,3 +444,16 @@ AI remains advisory and must not autonomously command steering, throttle or brak
 ![PUI89 AI Step-Through Scooter 4D time-sequenced concept visualization](docs/pui89-scooter-4d-concept-sequence.svg)
 
 This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
+
+
+## Recommended next milestone — rider-first hazard awareness
+
+Keep the first demonstrator advisory-only and focused on a small, measurable rider-assistance problem.
+
+- Freeze the step-through geometry and rider-fit requirements for a broad range of adult riders, including skirt-compatible access, low-speed manoeuvrability and easy mounting/dismounting.
+- Define a road/flood hazard taxonomy and a rights-cleared dataset; separate water presence, estimated depth, road boundary and uncertainty. Unknown or obscured cases must trigger abstention.
+- Establish a reproducible perception baseline and report false alarms, missed hazards, depth-estimation error where applicable, calibration and environmental limits.
+- Keep the petrol-primary Mild Hybrid direction (electric assist, not electric-only) as a proposed powertrain study until architecture, packaging, supplier feasibility and safety requirements are reviewed.
+- AI remains advisory; rider retains steering, throttle and braking. The 20 cm wading target is a proposed engineering target, not tested or certified capability.
+
+**Next deliverable:** rider-fit/ergonomics checklist, hazard dataset specification, baseline evaluation and controlled flood/wet-surface test protocol. No roadworthiness or physical safety validation is claimed.

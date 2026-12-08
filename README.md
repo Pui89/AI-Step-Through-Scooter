@@ -457,3 +457,10 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 - AI remains advisory; rider retains steering, throttle and braking. The 20 cm wading target is a proposed engineering target, not tested or certified capability.
 
 **Next deliverable:** rider-fit/ergonomics checklist, hazard dataset specification, baseline evaluation and controlled flood/wet-surface test protocol. No roadworthiness or physical safety validation is claimed.
+
+
+## Wave 35 — Multi-model perception & real-media integration
+
+- [AI Step-Through Scooter model/perception and real-media plan](docs/PUI89_MODEL_PERCEPTION_AND_REAL_MEDIA_WAVE35.md) — task-mapped candidate stack, real still/video capture requirements, evidence splits and rights/safety gates. Candidate models remain HOLD/DISCOVERY_ONLY; no media or training is claimed.
+
+- [Project real-media intake template](data/REAL_MEDIA_INTAKE_REGISTER_WAVE35_TEMPLATE.csv) — P11/P12 placeholders; independently measured water depth and rights/provenance gates required.

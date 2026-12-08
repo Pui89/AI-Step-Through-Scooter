@@ -464,3 +464,7 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 - [AI Step-Through Scooter model/perception and real-media plan](docs/PUI89_MODEL_PERCEPTION_AND_REAL_MEDIA_WAVE35.md) — task-mapped candidate stack, real still/video capture requirements, evidence splits and rights/safety gates. Candidate models remain HOLD/DISCOVERY_ONLY; no media or training is claimed.
 
 - [Project real-media intake template](data/REAL_MEDIA_INTAKE_REGISTER_WAVE35_TEMPLATE.csv) — P11/P12 placeholders; independently measured water depth and rights/provenance gates required.
+
+## Wave 37 — First-party real-media capture
+
+- [P11/P12 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P11_12.md)

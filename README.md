@@ -491,3 +491,7 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 - **Powertrain:** petrol-primary Mild Hybrid (MHEV), not BEV or PHEV.
 
 The previously discussed 200 mm flood depth is not a safe-wading rating. Water exposure must be defined and validated separately for each enclosure and market. Final dimensions must support easy step-through access, rider fit, durable suspension and serviceability.
+
+## Global All-Weather & Road-Surface Requirements
+
+The scooter's global mission covers wet and dry paved roads, selected rough rural roads, tropical heat/humidity, dust, coastal corrosion and validated high-altitude paved-road use. It is a **two-wheel petrol-primary Mild Hybrid scooter**, not an SUV or off-road adventure motorcycle. Deep sand, boulders, deep mud, snow/ice and flood crossing are not assumed safe operating conditions. The previously discussed 200 mm water depth remains an unverified study target, not a wading rating. See [Global All-Weather & Road-Surface Engineering Requirements v1.0](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md). **DOCUMENTED / NOT YET VERIFIED.**

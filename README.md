@@ -487,7 +487,7 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 
 - **Overall envelope:** 1,950–2,050 L × 700–760 handlebar W × 1,150–1,250 H mm, unladen on level ground.
 - **Wheelbase study:** 1,350–1,420 mm; **seat height study:** 760–800 mm; **ground-clearance study:** 150–180 mm.
-- **Payload engineering target:** 150 kg including rider, passenger and carried items; not a rated load until frame, suspension, tyre, wheel, brake and stability tests pass.
+- **Payload engineering-study target:** 180 kg including rider, passenger and all carried items; not a rated load until whole-vehicle structural, suspension, wheel/tyre, brake, stability, durability and regulatory tests pass. A 200 kg target remains stretch feasibility only.
 - **Powertrain:** petrol-primary Mild Hybrid (MHEV), not BEV or PHEV.
 
 The previously discussed 200 mm flood depth is not a safe-wading rating. Water exposure must be defined and validated separately for each enclosure and market. Final dimensions must support easy step-through access, rider fit, durable suspension and serviceability.
@@ -519,3 +519,8 @@ The product objective is the best manufacturable, serviceable and safe version o
 The engineering programme now includes whole-vehicle load-path design, frame fatigue, suspension, wheel/tyre load ratings, loaded braking, wet grip, thermal management, dust/water/corrosion protection, passenger/cargo safety, human factors, serviceability, manufacturing quality and AI/electrical safety. The 180 kg combined payload remains a study target, not an approved rating; 200 kg remains a stretch feasibility study only.
 
 Establish a market-specific homologation matrix after confirming the final vehicle category. Assess applicable current UN Regulation No. 78 braking requirements, relevant tyre/wheel, EMC, lighting, controls, noise, emissions and electrical-safety requirements. ISO/TR 5340:2023 can guide motorcycle E/E hazard analysis; it is not a type approval. Thai and export-market legal requirements must each be checked. See section 12 of the engineering requirements. **DOCUMENTED / NOT YET VERIFIED.**
+
+
+## Engineering Verification & Production Readiness
+
+The project now includes a requirements-to-verification matrix covering structural load paths, the proposed 180 kg payload study, axle loads, suspension, wheels/tyres, loaded braking, MHEV safety, thermal/dust/water/corrosion protection, mountain/desert missions, AI advisory safety, serviceability and production gates. Gate A remains open until vehicle category, target markets, powertrain, mass budget and measurable operating limits are approved. [Open the verification matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md). **DOCUMENTED / NOT YET VERIFIED.**

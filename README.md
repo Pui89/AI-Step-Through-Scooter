@@ -504,3 +504,9 @@ The scooter's global mission covers wet and dry paved roads, selected rough rura
 The scooter must remain a two-wheel step-through with open floorboard access. Reinforce the complete load path while retaining easy mounting: frame/underbone structure, steering head, swingarm and pivots, suspension, wheels, tyres, bearings, brakes, stand, passenger footrests and luggage mounts. Validate axle loads, centre of gravity, fatigue, pothole impacts, repeated loaded braking, downhill heat, wet grip, handling and loaded hill climbing. Define GVW only after measured curb mass and approved payload are established.
 
 No 180 kg or 200 kg payload capability is claimed until the complete vehicle passes the required engineering and regulatory tests. See [Global All-Weather & Road-Surface Engineering Requirements v1.0](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md), section 10. **DOCUMENTED / NOT YET VERIFIED.**
+
+## Mountain & Desert Mobility Direction
+
+The scooter's engineering study now includes **selected mountain roads and firm desert tracks**, without changing its two-wheel step-through identity or petrol-primary MHEV direction. Mountain scope: paved gradients, switchbacks and selected rough rural roads/compacted gravel after loaded climbing, downhill braking, thermal, clearance, wheel-impact and handling validation. Desert scope: paved roads, maintained tracks, hard-packed sand and compacted gravel after dust-ingress, filtration, heat, cooling, tyre and suspension validation.
+
+Loose/deep sand, dunes, severe rock steps, unstable scree and technical off-road trails are not assumed safe. This is a research/design direction, not demonstrated terrain capability. See sections 11 and SMP-08/SMP-09 in the engineering requirements.

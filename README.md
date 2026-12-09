@@ -54,6 +54,19 @@ PUI89 AI Step-Through Scooter is a **practical two-wheel step-through mobility c
 **ผู้ใช้งาน:** ผู้เดินทางประจำวัน ผู้ใช้รถจักรยานยนต์ในเมือง และผู้ที่ต้องการรถแบบ Step-Through ที่ขึ้นลงสะดวก  
 **ประโยชน์หลัก:** เพิ่มข้อมูลประกอบการรับรู้สภาพถนนและสุขภาพรถ โดยผู้ขับขี่ยังคงควบคุมรถเองทั้งหมด
 
+
+
+## Petrol-Primary Mild-Hybrid Powertrain (MHEV)
+
+**Powertrain direction: petrol-primary, non-plug-in Mild Hybrid Electric Vehicle (MHEV) with electric assist.** This scooter is **not a BEV and not a PHEV**. The petrol engine remains the primary propulsion source; an electric machine may assist when supported by the final engineered topology. Onboard energy recovery may be used if the selected system supports it. External plug-in charging and electric-only range are not part of the current product definition.
+
+The AI may monitor approved, read-only engine, electric-assist, battery, energy-recovery and electrical-system signals, then provide rider-facing status and maintenance advice. It must not command throttle, engine start/stop, propulsion torque, braking, steering, traction control or battery-management functions. Exact engine, voltage architecture, motor/starter-generator topology, battery chemistry/capacity, assist output and regenerative strategy remain **TBD** pending engineering selection and verification.
+
+- [Detailed MHEV powertrain & AI requirements](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/feature/scooter-mild-hybrid-specification/docs/products/PUI89_AI_STEP_THROUGH_SCOOTER_MILD_HYBRID_AI_REQUIREMENTS_V1.0.md)
+- [English product website](https://pui89.github.io/ai-robot-motorcycle.html) · [Thai product website](https://pui89.github.io/ai-robot-motorcycle-th.html)
+
+**Maturity:** product identity and AI boundaries specified; exact hardware architecture not selected; no scooter integration, model training, road test or certification is claimed.
+
 ## Product-specific functions
 
 - Near-field awareness of vehicles, pedestrians, animals, obstacles and road context.

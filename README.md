@@ -510,3 +510,12 @@ No 180 kg or 200 kg payload capability is claimed until the complete vehicle pas
 The scooter's engineering study now includes **selected mountain roads and firm desert tracks**, without changing its two-wheel step-through identity or petrol-primary MHEV direction. Mountain scope: paved gradients, switchbacks and selected rough rural roads/compacted gravel after loaded climbing, downhill braking, thermal, clearance, wheel-impact and handling validation. Desert scope: paved roads, maintained tracks, hard-packed sand and compacted gravel after dust-ingress, filtration, heat, cooling, tyre and suspension validation.
 
 Loose/deep sand, dunes, severe rock steps, unstable scree and technical off-road trails are not assumed safe. This is a research/design direction, not demonstrated terrain capability. See sections 11 and SMP-08/SMP-09 in the engineering requirements.
+
+
+## Production-Grade Product & International Standards Direction
+
+The product objective is the best manufacturable, serviceable and safe version of a premium, high-payload **two-wheel step-through scooter** with petrol-primary MHEV propulsion. It must retain easy step-through access and rider-first ergonomics; it must not become an adventure motorcycle or three-wheeler to achieve terrain or payload goals.
+
+The engineering programme now includes whole-vehicle load-path design, frame fatigue, suspension, wheel/tyre load ratings, loaded braking, wet grip, thermal management, dust/water/corrosion protection, passenger/cargo safety, human factors, serviceability, manufacturing quality and AI/electrical safety. The 180 kg combined payload remains a study target, not an approved rating; 200 kg remains a stretch feasibility study only.
+
+Establish a market-specific homologation matrix after confirming the final vehicle category. Assess applicable current UN Regulation No. 78 braking requirements, relevant tyre/wheel, EMC, lighting, controls, noise, emissions and electrical-safety requirements. ISO/TR 5340:2023 can guide motorcycle E/E hazard analysis; it is not a type approval. Thai and export-market legal requirements must each be checked. See section 12 of the engineering requirements. **DOCUMENTED / NOT YET VERIFIED.**

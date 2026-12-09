@@ -92,3 +92,35 @@ Each profile must define vehicle configuration, rider/passenger/cargo mass, tyre
 **NOT YET VERIFIED:** scooter hardware, tyre/suspension configuration, high-altitude operation, wet grip, braking, ABS/CBS, dust/water sealing, 200 mm water exposure, corrosion, thermal performance, rider comfort, durability, model performance and regulatory compliance.
 
 No prototype build, procurement, supplier selection, road testing, merge or deployment is authorized by this document.
+
+
+## 10. High-Payload / Heavy-Duty Step-Through Design
+
+**Product objective:** retain the conventional two-wheel step-through scooter identity while engineering a stronger-than-basic-duty load-carrying platform. A high payload target must not be achieved by simply fitting stiffer springs; the complete vehicle load path and dynamic handling must be engineered together.
+
+### Preliminary payload target for engineering study
+
+- **Combined payload design target: 180 kg**, including rider, passenger and all carried cargo/accessories. This is a proposed engineering target, **not an approved load rating**.
+- **Stretch study: 200 kg combined payload** only if frame, wheel/tyre, suspension, braking, thermal, stability and market homologation analyses show a credible path. Do not publish or label 200 kg as a capability unless fully validated.
+- The earlier 150 kg combined payload figure is superseded as the preferred study target, but remains an earlier unverified baseline for comparison.
+- Define curb mass, gross vehicle mass (GVW), front/rear axle loads, rider/passenger distribution and luggage limits after the architecture is selected. GVW = measured curb mass + approved payload; no numeric GVW is selected yet.
+
+### Required engineering provisions
+
+1. **Step-through frame:** preserve the open step-through access and floorboard. Study a reinforced underbone/backbone structure, high-strength material options, cross-members and fatigue-resistant joints. Do not compromise ground clearance, ingress/egress or service access.
+2. **Suspension:** size fork, swingarm, pivots, bearings and rear suspension for full-load operation and repeated bumps. Evaluate progressive-rate springs and adjustable preload; damping must control rebound and bottoming without making the unloaded ride harsh.
+3. **Wheels and tyres:** select load-rated rims, spokes/cast structure, hubs, bearings and tyres with suitable load and speed ratings. Validate heat build-up, impact resistance, puncture resistance and wet grip at maximum approved load.
+4. **Brakes:** calculate loaded stopping energy and thermal capacity; validate repeated stops, downhill braking, wet braking and fade. Evaluate market-appropriate ABS/CBS requirements and ensure the system is matched to loaded axle distribution.
+5. **Stability and handling:** assess steering geometry, centre of gravity, side-wind response, cornering clearance, low-speed balance, passenger movement and cargo shift at empty, nominal and maximum test loads.
+6. **Luggage and passenger interfaces:** engineered grab rails, passenger footrests, rack/top-box mounts and tie-down points must have separately declared limits. No improvised frame-mounted cargo or excessive high/rearward loading.
+7. **Powertrain and thermal:** verify petrol engine and MHEV assist performance, clutch/transmission, cooling and sustained gradeability under maximum test load, including hot-weather and high-altitude profiles.
+8. **Stand and parking:** validate side/centre stand strength, parking stability and safe loading/unloading on level ground; never imply the stand is a lifting jack.
+9. **Human factors:** retain easy step-through access, adequate footboard area, seat comfort, safe passenger posture and manageable loaded seat height/centre of gravity.
+
+### Required load validation
+
+Test multiple configurations: unladen, rider-only, rider plus passenger, distributed cargo, and maximum proposed payload. Instrument frame strain, suspension travel, wheel/tyre temperature, brake temperature, axle loads and handling. Include fatigue cycles, pothole/impact events, repeated braking, grade climbs/descents, wet surfaces and post-test inspections. Establish pass/fail limits and retest rules before any rating is assigned.
+
+**Do not rate the vehicle by summing component catalogue limits alone.** The approved payload is limited by the weakest validated system and by applicable vehicle regulations.
+
+**Maturity:** 180 kg is a proposed combined-payload design target for engineering study; 200 kg is a stretch study only. Neither is tested, approved or certified. All frame, suspension, wheel, tyre, brake, GVW and axle-load values remain NOT YET VERIFIED.

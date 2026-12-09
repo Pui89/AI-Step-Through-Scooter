@@ -124,3 +124,34 @@ Test multiple configurations: unladen, rider-only, rider plus passenger, distrib
 **Do not rate the vehicle by summing component catalogue limits alone.** The approved payload is limited by the weakest validated system and by applicable vehicle regulations.
 
 **Maturity:** 180 kg is a proposed combined-payload design target for engineering study; 200 kg is a stretch study only. Neither is tested, approved or certified. All frame, suspension, wheel, tyre, brake, GVW and axle-load values remain NOT YET VERIFIED.
+
+
+## 11. Mountain & Desert Mobility — Defined Two-Wheel Operating Envelope
+
+The product may be engineered for selected mountain and desert **roads and firm tracks**, while retaining its two-wheel step-through scooter identity and petrol-primary MHEV powertrain. This is not a claim of unrestricted off-road capability.
+
+### Mountain mission
+- Paved mountain roads, switchbacks and sustained gradients within validated gradeability, cooling, braking and tyre limits.
+- Selected rough rural roads and compacted gravel only after loaded clearance, suspension, wheel-impact, frame-fatigue and handling tests.
+- Validate loaded starts on gradients, repeated uphill thermal performance, downhill brake fade, low-speed manoeuvring, cornering clearance and safe stopping on wet/loose surfaces.
+- Exclude exposed cliff tracks, severe rock steps, landslide zones, unstable scree, deep ruts and routes requiring motorcycle trials techniques.
+
+### Desert mission
+- Prioritise paved desert roads, maintained tracks, hard-packed sand and compacted gravel after validation.
+- Engineer dust filtration and sealing for intake, cooling system, electrical connectors, bearings, brakes and sensors; validate filter loading, heat soak, cooling and service intervals.
+- Validate tyre construction/pressure guidance, wheel impact, suspension travel, underbody protection, thermal limits and rider heat exposure.
+- Loose/deep sand, dunes, soft shoulders and dune climbing are outside the assumed operating envelope. Do not advise entering them.
+
+### Two-wheel configuration studies
+Evaluate (without preselecting): durable long-travel scooter-appropriate suspension; stronger frame and swingarm; protected underbody and vulnerable components; suitable high-load tyres and wheels; ground clearance compatible with step-through ergonomics; sealed serviceable intake/electrical systems; and a stable luggage/load arrangement. Any tyre, wheel or suspension change must be assessed as a complete vehicle for steering, braking, stability and legal compliance.
+
+### Mission profiles and gates
+Add:
+- **SMP-08 Mountain Road & Firm Track:** define gradient, altitude, surface roughness, load, speed, ambient temperature, braking duty and pass/fail thresholds.
+- **SMP-09 Desert Road & Hard-Packed Track:** define ambient heat, dust concentration, track firmness, load, speed, tyre condition, cooling and filtration acceptance thresholds.
+
+For both profiles test unladen, rider-only and proposed maximum-payload configurations. Require instrumented braking, thermal, vibration, wheel/tyre, frame-fatigue, handling and post-test inspections. Abort criteria must cover loss of traction, overheating, brake fade, structural damage, visibility loss and route hazards.
+
+**Capability statement:** “Designed for evaluation on selected mountain roads and firm desert tracks” is acceptable as a research direction. “Can ride anywhere,” “desert dune capable,” “extreme off-road” and “all-terrain proven” are not supported.
+
+**Maturity:** DOCUMENTED design direction only. No prototype, terrain test, tyre selection, gradeability result, heat/dust test, payload rating or regulatory approval is verified.

@@ -155,3 +155,53 @@ For both profiles test unladen, rider-only and proposed maximum-payload configur
 **Capability statement:** “Designed for evaluation on selected mountain roads and firm desert tracks” is acceptable as a research direction. “Can ride anywhere,” “desert dune capable,” “extreme off-road” and “all-terrain proven” are not supported.
 
 **Maturity:** DOCUMENTED design direction only. No prototype, terrain test, tyre selection, gradeability result, heat/dust test, payload rating or regulatory approval is verified.
+
+
+## 12. Production-Grade Engineering, Usability & Compliance Gate
+
+### Product objective
+Develop the best technically credible, manufacturable and serviceable version of this product: a premium, high-payload, two-wheel **step-through scooter** with petrol-primary Mild Hybrid Electric Vehicle (MHEV) propulsion. Do not change it into an adventure motorcycle, dirt bike, three-wheeler or SUV to achieve the target. Design excellence means balanced whole-vehicle performance, not maximising one specification at the expense of safety, cost, usability or reliability.
+
+### Design principles
+- **Safety first:** predictable handling, braking and rider ergonomics at every approved load; fail-safe mechanical design; clear warnings; no AI actuation of steering, throttle or brakes.
+- **High payload without overstating capacity:** retain 180 kg combined rider/passenger/cargo as an engineering-study target; 200 kg remains a stretch feasibility study only. Final payload and GVW must be determined by the weakest validated system, axle loads, tyre ratings and applicable law.
+- **Real-world usability:** easy step-through entry, comfortable seating, passenger accommodation, secure practical storage, manageable parked and low-speed handling, weather protection, readable instruments and low distraction.
+- **All-weather durability:** tropical heat/humidity, monsoon rain, dust, salt corrosion and cold-weather exposure within defined limits, with maintainable seals, connectors, filters and service intervals.
+- **Terrain capability with honest boundaries:** selected paved mountain roads, graded rough roads and firm desert tracks only after validation. No claim of deep sand, dunes, boulder fields, deep mud, snow/ice or flood-crossing capability.
+- **Manufacturability and serviceability:** design for assembly, inspection, repair, replaceable modules, standard tools, parts availability, diagnostic access, corrosion protection and lifecycle cost.
+- **Commercial and supply-chain controls:** commercial-use rights and provenance for all adopted software/data/models; no China-origin or China-controlled resources or suppliers under the PUI89 policy; supplier and component origin must be auditable.
+
+### Whole-vehicle architecture work packages
+1. Frame and load path: underbone/step-through structure, steering head, joints, swingarm pivots, fatigue, impact and corrosion.
+2. Suspension and chassis: front fork, rear shock(s), swingarm, wheel travel, damping, ground clearance, steering geometry and loaded stability.
+3. Wheels and tyres: approved load/speed ratings, wet grip, puncture/impact resistance, heat, wheel/hub/bearing fatigue and correct pressure/load instructions.
+4. Braking: front/rear system sizing, thermal capacity, wet performance, repeated stops, fade, partial failure and ABS/CBS selection appropriate to vehicle category and market.
+5. Petrol-primary MHEV: select engine and electrical architecture only after duty-cycle, gradeability, thermal, durability, emissions, serviceability and cost studies. Define safe isolation, electrical protection and diagnostics for the chosen voltage class.
+6. Thermal and environmental protection: engine/electronics cooling, dust filtration, water-splash protection, drainage, connector sealing, condensation and salt/UV ageing.
+7. Human factors: rider reach, step-through clearance, footboard, seat height, passenger footrests/grab rails, visibility, mirrors, lighting, controls, vibration, noise and fatigue.
+8. Cargo and passenger systems: engineered rack/top-box/anchor points with individual load limits; centre-of-gravity and axle-load limits; prevent cargo movement and interference with rider/passenger.
+9. AI and electronics: advisory-only road/weather/vehicle-health intelligence; sensor health monitoring, uncertainty display, local alerts, privacy, cybersecurity and safe degraded modes.
+10. Service and production: modular replacement, diagnostic codes, maintenance schedule, corrosion/fastener strategy, assembly process, quality controls and end-of-line tests.
+
+### Standards and market approval strategy
+Create a market-by-market compliance matrix before design freeze. Confirm the final vehicle category/subcategory from engine capacity, power, design speed and construction; do not assume one regulation set applies to every market.
+
+- Use the applicable current version and amendments of **UN Regulation No. 78** as the principal international reference for Category L braking/type approval, including relevant wet-braking, high-speed, fade, failure and ABS tests as applicable to the final category and destination market.
+- Assess tyre and wheel approval requirements, including applicable UN regulations and national requirements for the selected tyre/wheel type.
+- Assess electromagnetic compatibility, lighting/signalling, controls/tell-tales, mirrors, noise, emissions, electrical safety, functional safety and production conformity requirements for each destination market.
+- Use **ISO/TR 5340:2023** as motorcycle-specific guidance for applying hazard analysis and risk assessment concepts to electrical/electronic safety-related systems. It is guidance, not a vehicle type approval or proof of compliance.
+- Include Thai type approval/registration requirements and separately map requirements for each intended export market. UNECE regulations are not automatically law in every country; local adoption and amendments must be checked.
+- Obtain assessment and testing from competent accredited laboratories/technical services and approval authorities as required. Maintain a traceable requirements-to-test evidence matrix.
+
+### Design verification and release gates
+- **Gate A — Requirements freeze:** user needs, intended markets, vehicle category, operating envelope, load cases, safety goals and measurable acceptance criteria approved.
+- **Gate B — Architecture feasibility:** frame/load-path calculations, mass and axle-load budget, powertrain and thermal trade-offs, suspension/braking/tyre selection rationale, FMEA/HARA and preliminary BOM.
+- **Gate C — Engineering prototype:** design review, component verification, instrumented whole-vehicle tests and failure analysis. No road release before safety review.
+- **Gate D — Design validation:** maximum-load durability, braking, wet grip, mountain grade/climb/descent, desert heat/dust, vibration, water ingress, corrosion, electrical/EMC, emissions/noise and human-factors tests.
+- **Gate E — Homologation and production readiness:** type approval for each market, production conformity, supplier quality, end-of-line tests, service manuals, parts and warranty support.
+- **Gate F — Controlled launch:** only after approvals and evidence are complete; monitor field reliability and corrective actions.
+
+### Required evidence and status discipline
+Every requirement must have an owner, rationale, verification method, acceptance threshold, result, evidence file, date, configuration and approval. Use DOCUMENTED / ANALYSED / IMPLEMENTED / TESTED / VALIDATED / APPROVED labels precisely. A design target, simulation, supplier brochure or concept image is not a passed physical test.
+
+**Current maturity:** this section defines the product-quality and compliance strategy only. No final design, prototype, accredited test, payload rating, type approval, production readiness or commercial road-use approval is claimed.

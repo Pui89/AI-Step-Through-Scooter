@@ -487,7 +487,15 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 
 - **Overall envelope:** 1,950–2,050 L × 700–760 handlebar W × 1,150–1,250 H mm, unladen on level ground.
 - **Wheelbase study:** 1,350–1,420 mm; **seat height study:** 760–800 mm; **ground-clearance study:** 150–180 mm.
-- **Payload engineering target:** 150 kg including rider, passenger and carried items; not a rated load until frame, suspension, tyre, wheel, brake and stability tests pass.
+- **Payload engineering-study target:** 180 kg including rider, passenger and all carried items; not a rated load until whole-vehicle structural, suspension, wheel/tyre, brake, stability, durability and regulatory tests pass. A 200 kg target remains stretch feasibility only.
 - **Powertrain:** petrol-primary Mild Hybrid (MHEV), not BEV or PHEV.
 
 The previously discussed 200 mm flood depth is not a safe-wading rating. Water exposure must be defined and validated separately for each enclosure and market. Final dimensions must support easy step-through access, rider fit, durable suspension and serviceability.
+
+## Global All-Weather, Mountain & Desert Requirements
+
+The engineering study covers selected paved mountain roads, graded rough roads and firm desert tracks, plus monsoon, tropical heat, humidity, dust and coastal corrosion. Deep sand/dunes, severe rock steps, deep mud, snow/ice and flood crossing are not assumed safe. See [Global All-Weather & Road-Surface Requirements](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md). **DOCUMENTED / NOT YET VERIFIED.**
+
+## Engineering Verification & Production Readiness
+
+The requirements-to-verification matrix covers 22 system checks, load cases, Gate A open decisions and Gates A–F release progression. [Open the Engineering Verification Matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md). Gate A remains OPEN. **DOCUMENTED / NOT YET VERIFIED.**

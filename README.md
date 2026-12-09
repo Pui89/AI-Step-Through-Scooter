@@ -491,3 +491,31 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 - **Powertrain:** petrol-primary Mild Hybrid (MHEV), not BEV or PHEV.
 
 The previously discussed 200 mm flood depth is not a safe-wading rating. Water exposure must be defined and validated separately for each enclosure and market. Final dimensions must support easy step-through access, rider fit, durable suspension and serviceability.
+
+## Global All-Weather & Road-Surface Requirements
+
+The scooter's global mission covers wet and dry paved roads, selected rough rural roads, tropical heat/humidity, dust, coastal corrosion and validated high-altitude paved-road use. It is a **two-wheel petrol-primary Mild Hybrid scooter**, not an SUV or off-road adventure motorcycle. Deep sand, boulders, deep mud, snow/ice and flood crossing are not assumed safe operating conditions. The previously discussed 200 mm water depth remains an unverified study target, not a wading rating. See [Global All-Weather & Road-Surface Engineering Requirements v1.0](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md). **DOCUMENTED / NOT YET VERIFIED.**
+
+
+## High-Payload Heavy-Duty Step-Through Direction
+
+**New engineering-study target: 180 kg combined payload**, counting rider, passenger and all cargo/accessories. This is a design target only—not a certified load rating. A 200 kg combined-payload stretch study may be evaluated only if frame, suspension, wheels/tyres, brakes, thermal performance, stability and legal homologation support it. The earlier 150 kg figure is retained only as an unverified comparison baseline.
+
+The scooter must remain a two-wheel step-through with open floorboard access. Reinforce the complete load path while retaining easy mounting: frame/underbone structure, steering head, swingarm and pivots, suspension, wheels, tyres, bearings, brakes, stand, passenger footrests and luggage mounts. Validate axle loads, centre of gravity, fatigue, pothole impacts, repeated loaded braking, downhill heat, wet grip, handling and loaded hill climbing. Define GVW only after measured curb mass and approved payload are established.
+
+No 180 kg or 200 kg payload capability is claimed until the complete vehicle passes the required engineering and regulatory tests. See [Global All-Weather & Road-Surface Engineering Requirements v1.0](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md), section 10. **DOCUMENTED / NOT YET VERIFIED.**
+
+## Mountain & Desert Mobility Direction
+
+The scooter's engineering study now includes **selected mountain roads and firm desert tracks**, without changing its two-wheel step-through identity or petrol-primary MHEV direction. Mountain scope: paved gradients, switchbacks and selected rough rural roads/compacted gravel after loaded climbing, downhill braking, thermal, clearance, wheel-impact and handling validation. Desert scope: paved roads, maintained tracks, hard-packed sand and compacted gravel after dust-ingress, filtration, heat, cooling, tyre and suspension validation.
+
+Loose/deep sand, dunes, severe rock steps, unstable scree and technical off-road trails are not assumed safe. This is a research/design direction, not demonstrated terrain capability. See sections 11 and SMP-08/SMP-09 in the engineering requirements.
+
+
+## Production-Grade Product & International Standards Direction
+
+The product objective is the best manufacturable, serviceable and safe version of a premium, high-payload **two-wheel step-through scooter** with petrol-primary MHEV propulsion. It must retain easy step-through access and rider-first ergonomics; it must not become an adventure motorcycle or three-wheeler to achieve terrain or payload goals.
+
+The engineering programme now includes whole-vehicle load-path design, frame fatigue, suspension, wheel/tyre load ratings, loaded braking, wet grip, thermal management, dust/water/corrosion protection, passenger/cargo safety, human factors, serviceability, manufacturing quality and AI/electrical safety. The 180 kg combined payload remains a study target, not an approved rating; 200 kg remains a stretch feasibility study only.
+
+Establish a market-specific homologation matrix after confirming the final vehicle category. Assess applicable current UN Regulation No. 78 braking requirements, relevant tyre/wheel, EMC, lighting, controls, noise, emissions and electrical-safety requirements. ISO/TR 5340:2023 can guide motorcycle E/E hazard analysis; it is not a type approval. Thai and export-market legal requirements must each be checked. See section 12 of the engineering requirements. **DOCUMENTED / NOT YET VERIFIED.**

@@ -481,3 +481,13 @@ Keep the first demonstrator advisory-only and focused on a small, measurable rid
 ## Wave 37 — First-party real-media capture
 
 - [P11/P12 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P11_12.md)
+
+
+## Preliminary global product dimensions — design targets only
+
+- **Overall envelope:** 1,950–2,050 L × 700–760 handlebar W × 1,150–1,250 H mm, unladen on level ground.
+- **Wheelbase study:** 1,350–1,420 mm; **seat height study:** 760–800 mm; **ground-clearance study:** 150–180 mm.
+- **Payload engineering target:** 150 kg including rider, passenger and carried items; not a rated load until frame, suspension, tyre, wheel, brake and stability tests pass.
+- **Powertrain:** petrol-primary Mild Hybrid (MHEV), not BEV or PHEV.
+
+The previously discussed 200 mm flood depth is not a safe-wading rating. Water exposure must be defined and validated separately for each enclosure and market. Final dimensions must support easy step-through access, rider fit, durable suspension and serviceability.

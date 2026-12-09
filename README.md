@@ -495,3 +495,12 @@ The previously discussed 200 mm flood depth is not a safe-wading rating. Water e
 ## Global All-Weather & Road-Surface Requirements
 
 The scooter's global mission covers wet and dry paved roads, selected rough rural roads, tropical heat/humidity, dust, coastal corrosion and validated high-altitude paved-road use. It is a **two-wheel petrol-primary Mild Hybrid scooter**, not an SUV or off-road adventure motorcycle. Deep sand, boulders, deep mud, snow/ice and flood crossing are not assumed safe operating conditions. The previously discussed 200 mm water depth remains an unverified study target, not a wading rating. See [Global All-Weather & Road-Surface Engineering Requirements v1.0](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md). **DOCUMENTED / NOT YET VERIFIED.**
+
+
+## High-Payload Heavy-Duty Step-Through Direction
+
+**New engineering-study target: 180 kg combined payload**, counting rider, passenger and all cargo/accessories. This is a design target only—not a certified load rating. A 200 kg combined-payload stretch study may be evaluated only if frame, suspension, wheels/tyres, brakes, thermal performance, stability and legal homologation support it. The earlier 150 kg figure is retained only as an unverified comparison baseline.
+
+The scooter must remain a two-wheel step-through with open floorboard access. Reinforce the complete load path while retaining easy mounting: frame/underbone structure, steering head, swingarm and pivots, suspension, wheels, tyres, bearings, brakes, stand, passenger footrests and luggage mounts. Validate axle loads, centre of gravity, fatigue, pothole impacts, repeated loaded braking, downhill heat, wet grip, handling and loaded hill climbing. Define GVW only after measured curb mass and approved payload are established.
+
+No 180 kg or 200 kg payload capability is claimed until the complete vehicle passes the required engineering and regulatory tests. See [Global All-Weather & Road-Surface Engineering Requirements v1.0](docs/PUI89_GLOBAL_ALL_WEATHER_ROAD_SURFACE_REQUIREMENTS_V1.0.md), section 10. **DOCUMENTED / NOT YET VERIFIED.**

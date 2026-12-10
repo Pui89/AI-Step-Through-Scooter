@@ -516,3 +516,11 @@ The scooter programme now uses a requirements-to-verification baseline rather th
 **Status:** DOCUMENTED / NOT YET VERIFIED. No physical scooter, payload rating, mountain/desert capability, supplier selection, road test, certification or production readiness is established. Documentation does not authorise procurement or public-road testing.
 
 [Open the Engineering Verification & Production Readiness Matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md).
+
+## Product Concept Baseline v1.1
+
+See [PUI89 AI Step-Through Scooter — Preliminary Product Concept Baseline v1.1](docs/portfolio/PUI89_PRODUCT_CONCEPT_BASELINE_V1.1.md) for the preliminary design envelope, AI/control boundary and explicit maturity limitations. This is a concept/software-architecture baseline, not evidence of a built or field-validated physical product.
+
+## Requirements & Verification Matrix v1.0
+
+See [PUI89 AI Step-Through Scooter — Product Requirements & Engineering Verification Matrix](docs/engineering/PUI89_PRODUCT_REQUIREMENTS_AND_VERIFICATION_MATRIX_V1.0.md) for traceable requirements, acceptance criteria, verification methods and required evidence. This is a verification plan, not a report of tests executed.

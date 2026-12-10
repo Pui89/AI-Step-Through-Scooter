@@ -521,3 +521,8 @@ The scooter programme now uses a requirements-to-verification baseline rather th
 ## Standards & Regulatory Register
 
 The market-neutral register defines how PUI89 will verify legal classification, approval routes and standards. Thailand, EU, UK, US and Japan are candidates only; no launch market or legal vehicle category is selected. [Open the Standards & Regulatory Register](docs/PUI89_SCOOTER_STANDARDS_REGULATORY_REGISTER_V1.0.md). **GATE A OPEN / NOT YET VERIFIED.**
+
+
+## Regulatory Requirements Traceability Matrix
+
+The traceability matrix connects 18 regulatory workstreams to the 22 open Gate A decisions and defines evidence needed for review. It does not determine legal applicability or select a launch market. [Open the Regulatory Requirements Traceability Matrix](docs/PUI89_SCOOTER_REGULATORY_REQUIREMENTS_TRACEABILITY_MATRIX_V1.0.md). **18/18 mapped; 0/18 applicability determinations accepted; GATE A OPEN.**

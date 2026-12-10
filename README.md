@@ -516,3 +516,10 @@ The scooter programme now uses a requirements-to-verification baseline rather th
 **Status:** DOCUMENTED / NOT YET VERIFIED. No physical scooter, payload rating, mountain/desert capability, supplier selection, road test, certification or production readiness is established. Documentation does not authorise procurement or public-road testing.
 
 [Open the Engineering Verification & Production Readiness Matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md).
+
+
+## Hardware & Technical Readiness
+
+See the [PUI89 AI Step-Through Scooter Hardware & Technical Readiness baseline](docs/HARDWARE-TECHNICAL-READINESS.md) for partner/manufacturer handover, interfaces, engineering TBDs, evidence labels, rider safety boundary, fault injection and OFF-01–OFF-15.
+
+**Maturity:** documentation and test planning only; no physical prototype, road test, validation, certification or production readiness is claimed.

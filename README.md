@@ -530,3 +530,8 @@ The traceability matrix connects 18 regulatory workstreams to the 22 open Gate A
 ## Gate A Technical Decision Evidence Pack
 
 The controlled evidence pack defines the evidence, reviewer and approval fields for all 22 Gate A decisions. It is a template only; no technical specification, market, legal category, supplier or test release is approved. [Open the Gate A Technical Decision Evidence Pack](docs/PUI89_SCOOTER_GATE_A_TECHNICAL_DECISION_EVIDENCE_PACK_V1.0.md). **22 decisions in scope; 0 accepted; GATE A OPEN.**
+
+
+## Gate A Primary-Source Verification Log
+
+The first desk-research pass has located official source records for Thailand, the EU, UK, US, Japan and UNECE. These are source discoveries, not determinations of legal applicability or approval. [Open the Gate A Primary-Source Verification Log](docs/PUI89_SCOOTER_GATE_A_PRIMARY_SOURCE_VERIFICATION_LOG_V1.0.md). **SOURCE LOCATED / APPLICABILITY PENDING / GATE A OPEN.**

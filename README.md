@@ -530,3 +530,7 @@ The traceability matrix connects 18 regulatory workstreams to the 22 open Gate A
 ## Gate A Technical Decision Evidence Pack
 
 The controlled evidence pack defines the evidence, reviewer and approval fields for all 22 Gate A decisions. It is a template only; no technical specification, market, legal category, supplier or test release is approved. [Open the Gate A Technical Decision Evidence Pack](docs/PUI89_SCOOTER_GATE_A_TECHNICAL_DECISION_EVIDENCE_PACK_V1.0.md). **22 decisions in scope; 0 accepted; GATE A OPEN.**
+
+## Gate A Evidence Acquisition Plan
+
+The acquisition plan prioritises free official-source research and evidence gathering for all 22 Gate A decisions. It includes candidate jurisdiction portals, evidence screening, roles, dependencies and stop conditions. Sources are discovery starting points only; no legal applicability or product decision is approved. [Open the Gate A Evidence Acquisition Plan](docs/PUI89_SCOOTER_GATE_A_EVIDENCE_ACQUISITION_PLAN_V1.0.md). **Documented plan / 0 evidence items acquired by this plan / Gate A OPEN.**

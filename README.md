@@ -540,3 +540,8 @@ The first desk-research pass has located official source records for Thailand, t
 ## A-01/A-02 Market & Vehicle Classification Comparison
 
 The market comparison covers Thailand, EU, UK, US and Japan, with conditional classification criteria and a Founder decision scorecard. No market or vehicle category is selected. [Open the A-01/A-02 Market & Vehicle Classification Comparison](docs/PUI89_SCOOTER_A01_A02_MARKET_AND_VEHICLE_CLASSIFICATION_COMPARISON_V1.0.md). **A-01 OPEN / A-02 OPEN / GATE A OPEN.**
+
+
+## Technical Configuration Decision Matrix
+
+A bilingual, unscored comparison of petrol-primary MHEV architectures, electric-assist power study bands, design-speed scenarios, mass strategies and market-specific legal sensitivities. No engine, motor, speed, mass, topology or market is selected. [Open the Technical Configuration Decision Matrix](docs/PUI89_SCOOTER_TECHNICAL_CONFIGURATION_DECISION_MATRIX_V1.0.md). **STUDY SCENARIOS ONLY / NO CONFIGURATION SELECTED / GATE A OPEN.**

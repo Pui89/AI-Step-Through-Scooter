@@ -18,6 +18,8 @@ def classify_scenario(observation: dict[str, Any]) -> dict[str, Any]:
     values = {k: observation[k] for k in ("traction_estimate", "visibility_m", "obstacle_distance_m", "observation_age_ms")}
     if not isinstance(surface, str) or surface not in VALID_SURFACES:
         return _result("UNKNOWN_DEGRADED", "Surface label is unsupported", ["surface"])
+    if surface == "unknown":
+        return _result("UNKNOWN_DEGRADED", "Road surface is unknown; do not infer normal traction", ["surface"])
     for name, value in values.items():
         if isinstance(value, bool) or not isinstance(value, (int, float)):
             return _result("UNKNOWN_DEGRADED", f"{name} is not numeric", [name])

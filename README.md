@@ -535,3 +535,8 @@ The controlled evidence pack defines the evidence, reviewer and approval fields 
 ## Gate A Primary-Source Verification Log
 
 The first desk-research pass has located official source records for Thailand, the EU, UK, US, Japan and UNECE. These are source discoveries, not determinations of legal applicability or approval. [Open the Gate A Primary-Source Verification Log](docs/PUI89_SCOOTER_GATE_A_PRIMARY_SOURCE_VERIFICATION_LOG_V1.0.md). **SOURCE LOCATED / APPLICABILITY PENDING / GATE A OPEN.**
+
+
+## A-01/A-02 Market & Vehicle Classification Comparison
+
+The market comparison covers Thailand, EU, UK, US and Japan, with conditional classification criteria and a Founder decision scorecard. No market or vehicle category is selected. [Open the A-01/A-02 Market & Vehicle Classification Comparison](docs/PUI89_SCOOTER_A01_A02_MARKET_AND_VEHICLE_CLASSIFICATION_COMPARISON_V1.0.md). **A-01 OPEN / A-02 OPEN / GATE A OPEN.**

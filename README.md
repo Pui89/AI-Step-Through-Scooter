@@ -526,3 +526,7 @@ The market-neutral register defines how PUI89 will verify legal classification, 
 ## Regulatory Requirements Traceability Matrix
 
 The traceability matrix connects 18 regulatory workstreams to the 22 open Gate A decisions and defines evidence needed for review. It does not determine legal applicability or select a launch market. [Open the Regulatory Requirements Traceability Matrix](docs/PUI89_SCOOTER_REGULATORY_REQUIREMENTS_TRACEABILITY_MATRIX_V1.0.md). **18/18 mapped; 0/18 applicability determinations accepted; GATE A OPEN.**
+
+## Gate A Technical Decision Evidence Pack
+
+The controlled evidence pack defines the evidence, reviewer and approval fields for all 22 Gate A decisions. It is a template only; no technical specification, market, legal category, supplier or test release is approved. [Open the Gate A Technical Decision Evidence Pack](docs/PUI89_SCOOTER_GATE_A_TECHNICAL_DECISION_EVIDENCE_PACK_V1.0.md). **22 decisions in scope; 0 accepted; GATE A OPEN.**

@@ -516,3 +516,8 @@ The scooter programme now uses a requirements-to-verification baseline rather th
 **Status:** DOCUMENTED / NOT YET VERIFIED. No physical scooter, payload rating, mountain/desert capability, supplier selection, road test, certification or production readiness is established. Documentation does not authorise procurement or public-road testing.
 
 [Open the Engineering Verification & Production Readiness Matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md).
+
+
+## Standards & Regulatory Register
+
+The market-neutral register defines how PUI89 will verify legal classification, approval routes and standards. Thailand, EU, UK, US and Japan are candidates only; no launch market or legal vehicle category is selected. [Open the Standards & Regulatory Register](docs/PUI89_SCOOTER_STANDARDS_REGULATORY_REGISTER_V1.0.md). **GATE A OPEN / NOT YET VERIFIED.**

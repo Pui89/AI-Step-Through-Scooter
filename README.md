@@ -499,3 +499,20 @@ The engineering study covers selected paved mountain roads, graded rough roads a
 ## Engineering Verification & Production Readiness
 
 The requirements-to-verification matrix covers 22 system checks, load cases, Gate A open decisions and Gates A–F release progression. [Open the Engineering Verification Matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md). Gate A remains OPEN. **DOCUMENTED / NOT YET VERIFIED.**
+
+
+## Engineering Baseline — Requirements Before Hardware Selection
+
+The scooter programme now uses a requirements-to-verification baseline rather than unverified performance claims:
+
+- **Vehicle identity:** two-wheel step-through scooter; petrol-primary, non-plug-in Mild Hybrid (MHEV), not BEV/PHEV.
+- **Payload study:** 180 kg combined rider, passenger and cargo is a study target only; 200 kg is a stretch-feasibility case only. Neither is an approved rating.
+- **Mission studies:** selected paved mountain roads, graded rough roads and firm desert tracks, subject to a defined operating envelope and validation. No flood-wading capability is claimed.
+- **Verification coverage:** 22 checks spanning ingress/egress, frame and load paths, axle loads, suspension, wheels/tyres, braking, handling, gradeability, MHEV electrical safety, thermal management, dust/water exposure, corrosion, cargo restraints, parking, lighting, EMC, AI advisory safety and serviceability.
+- **Release gates:** Gate A requirements/market freeze; Gate B architecture feasibility and safety analysis; Gate C prototype/component verification; Gate D design validation; Gate E type approval and production readiness; Gate F controlled launch.
+
+**Gate A remains OPEN.** Vehicle category, target markets, engine and MHEV architecture, mass/axle budgets, rider envelope, tyres, duty cycle and applicable regulatory editions must be resolved before architecture freeze. Numerical pass/fail limits must come from applicable regulations, approved component specifications and signed engineering analysis—not invented targets.
+
+**Status:** DOCUMENTED / NOT YET VERIFIED. No physical scooter, payload rating, mountain/desert capability, supplier selection, road test, certification or production readiness is established. Documentation does not authorise procurement or public-road testing.
+
+[Open the Engineering Verification & Production Readiness Matrix](docs/PUI89_SCOOTER_ENGINEERING_VERIFICATION_MATRIX_V1.0.md).

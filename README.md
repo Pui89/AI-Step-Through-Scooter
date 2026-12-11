@@ -545,3 +545,10 @@ The market comparison covers Thailand, EU, UK, US and Japan, with conditional cl
 ## Technical Configuration Decision Matrix
 
 A bilingual, unscored comparison of petrol-primary MHEV architectures, electric-assist power study bands, design-speed scenarios, mass strategies and market-specific legal sensitivities. No engine, motor, speed, mass, topology or market is selected. [Open the Technical Configuration Decision Matrix](docs/PUI89_SCOOTER_TECHNICAL_CONFIGURATION_DECISION_MATRIX_V1.0.md). **STUDY SCENARIOS ONLY / NO CONFIGURATION SELECTED / GATE A OPEN.**
+
+
+## Thailand Primary Regulatory Evidence — Gate A
+
+[Thailand primary regulatory evidence register v1.0](docs/PUI89_THAILAND_PRIMARY_REGULATORY_EVIDENCE_REGISTER_V1.0.md)
+
+**Status:** Official Thai source leads have been identified for hybrid-motorcycle terminology, emissions-standard scope and DLT electric-motor provisions. Exact applicability, current legal editions, vehicle category and approval route remain OPEN. This register does not select a market or vehicle class and does not authorise testing, procurement, prototype construction or certification.

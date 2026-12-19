@@ -1,32 +1,29 @@
-# Security Policy
+# AI Step-Through Scooter — Security Policy
 
-## Scope
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.
 
-This repository is an early-stage software research scaffold. It is not connected to a physical motorcycle and must not be used as a vehicle-control system.
+## Specific security focus
+Separate connectivity from propulsion/braking; secure firmware/diagnostics; validate sensor identity/calibration; rider retains control; AI warnings cannot bypass physical safety; define safe response to faults.
 
-## Reporting a vulnerability
+## Mandatory controls
+1. Inventory assets, interfaces, data flows and trust boundaries; maintain a threat model.
+2. Require authenticated privileged access, least privilege and unique credentials.
+3. Verify integrity of code, firmware, model weights, configurations, calibration and data manifests.
+4. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+5. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+6. Keep secrets out of source, logs and build artifacts; define rotation/revocation.
+7. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+8. Validate and bound untrusted inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+9. Log security events without secrets or unnecessary personal data; define privacy retention/deletion.
+10. Define incident response, patching, recovery and vulnerability disclosure.
+11. AI outputs do not replace independent safety interlocks or authorize unsafe physical actions.
+12. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-Please do not publish exploitable details in a public issue. Use GitHub's private vulnerability reporting feature if it is enabled for this repository. Otherwise contact the repository owner privately through an appropriate GitHub channel.
+## Evidence and release gate
+Record commit/build, versions, test procedure, environment, expected/actual results, logs and limitations. Use DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS.
 
-Include:
-- affected file, component, or commit;
-- impact and conditions required to reproduce;
-- a minimal proof of concept that does not target real vehicles or people;
-- suggested mitigation, if known.
+## Zero-cost constraint
+Prefer local/offline checks. Do not introduce paid services, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private media or personal data.
 
-Do not include secrets, personal data, or unsafe instructions.
-
-## Security expectations
-
-- Never commit tokens, passwords, private keys, or personal data.
-- Review dependencies and licenses before adoption.
-- Validate all external and simulated inputs.
-- Keep permissions least-privilege and protect the default branch.
-- Require review and passing checks before merging when repository settings permit.
-- Treat generated/model-produced content as untrusted input.
-- No physical vehicle, actuator, or safety-critical hardware testing is in scope.
-
-
-## Automated verification
-
-This repository currently contains project documentation and GitHub Actions workflow definitions rather than Python application source. The security workflow therefore scans the GitHub Actions workflow language and checks the current repository for common exposed-credential patterns. A successful scan is not hardware validation or proof of vehicle safety.
+## References
+NISTIR 8259A; NIST SP 800-193; NIST SP 800-218; CISA Secure by Design; OWASP ASVS/IoT Security Guidance. This policy is not evidence of implementation, testing, certification or production deployment.

@@ -103,3 +103,26 @@ class MotorcycleScenarioTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_extremely_large_integer_inputs_fail_closed(self):
+        huge = 10 ** 1000
+        base = {
+            "surface": "dry",
+            "traction_estimate": 0.8,
+            "visibility_m": 100,
+            "obstacle_distance_m": 50,
+            "observation_age_ms": 100,
+        }
+        for field in ("traction_estimate", "visibility_m", "obstacle_distance_m", "observation_age_ms"):
+            with self.subTest(field=field):
+                result = classify_scenario({**base, field: huge})
+                self.assertEqual(result["state"], "UNKNOWN_DEGRADED")
+                self.assertEqual(result["authority"], "ADVISORY_ONLY_NO_ACTUATION")
+
+    def test_malformed_scenarios_never_emit_actuation_authority(self):
+        for observation in (None, [], "invalid", 42, {"surface": "unknown"}):
+            result = classify_scenario(observation)
+            self.assertEqual(result["authority"], "ADVISORY_ONLY_NO_ACTUATION")
+            self.assertEqual(result["source"], "SYNTHETIC_TEST_INPUT")
+            self.assertFalse({"throttle", "brake", "steering", "ignition"} & result.keys())

@@ -12,7 +12,7 @@
 - **Payload:** 150–180 kg payload target (rider + passenger + cargo)
 - **Gross / maximum:** 280–320 kg gross-mass design range
 
-Curb mass and payload must reconcile to the selected gross-mass rating. Mild-hybrid petrol-primary with electric assist; braking, frame, tyres, suspension, handling and legal category require validation. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/main/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+Curb mass and payload must reconcile to the selected gross-mass rating. Mild-hybrid petrol-primary with electric assist; braking, frame, tyres, suspension, handling and legal category require validation. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
 
 
 

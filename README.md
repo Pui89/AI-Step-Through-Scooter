@@ -4,6 +4,17 @@
 **Engineering standard:** [PUI89 AI-First Engineering Adoption Profile](docs/PUI89_AI_FIRST_ENGINEERING_ADOPTION_V1_2026-12-20.md)
 [English](README.md) · [ภาษาไทย](README.th.md)
 
+## Preliminary dimensions & mass targets — 2026-12-26
+
+**Status: PROPOSED / NOT ENGINEERING-VALIDATED.**
+- **External envelope:** 2,000 × 730 × 1,200 mm (L × W × H)
+- **Empty / ready mass:** 115–140 kg curb-mass target
+- **Payload:** 150–180 kg payload target (rider + passenger + cargo)
+- **Gross / maximum:** 280–320 kg gross-mass design range
+
+Curb mass and payload must reconcile to the selected gross-mass rating. Mild-hybrid petrol-primary with electric assist; braking, frame, tyres, suspension, handling and legal category require validation. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+
+
 
 **A rider-first, two-wheel step-through scooter concept with advisory AI awareness.**
 

@@ -1,0 +1,17 @@
+input_id,domain,required_input,unit_or_format,source_required,acceptance_or_closure_rule,status,owner,dependency,evidence_reference,notes
+SCO-CAD-001,Vehicle package,Vehicle category and intended markets,approved statement,Requirements and legal review,Scope and market rules fixed,HOLD,Founder,Market/ODD,,TBD
+SCO-CAD-002,Vehicle package,Overall length width height,mm,Approved package study,Dimensioned package approved,HOLD,Vehicle engineering,001,,Not specified
+SCO-CAD-003,Chassis,Wheelbase and front/rear track,mm,Vehicle dynamics study,Geometry and stability review,HOLD,Vehicle engineering,002,,TBD
+SCO-CAD-004,Rider package,Seat height reach floorboard/step-through clearance,mm,Anthropometry and user study,Representative fit review,HOLD,Human factors,002,,Step-through requirement
+SCO-CAD-005,Chassis,Frame architecture and load paths,design definition,Structural analysis,Load cases and fatigue targets,HOLD,Structural engineering,002,,TBD
+SCO-CAD-006,Powertrain,Engine envelope and mounts,mm/interfaces,Exact engine datasheet,Fit thermal and service review,HOLD,Powertrain engineering,002,,Petrol-primary
+SCO-CAD-007,Powertrain,Motor-generator envelope and coupling,mm/interfaces,Selected MHEV topology/datasheets,Compatibility and torque path review,HOLD,Powertrain engineering,006,,MHEV not EV
+SCO-CAD-008,Powertrain,Transmission and final drive,ratios/interfaces,Manufacturer datasheet,Load and durability review,HOLD,Powertrain engineering,006,,TBD
+SCO-CAD-009,Energy,Battery/BMS/charger package,mm/kg/V/A,Selected cell/module datasheets,Electrical and thermal review,HOLD,Electrical engineering,007,,Chemistry/voltage TBD
+SCO-CAD-010,Fuel/Fumes,Fuel tank exhaust and heat shields,mm/thermal,Selected engine and applicable standards,Fire/thermal clearance review,HOLD,Vehicle engineering,006,,TBD
+SCO-CAD-011,Chassis,Suspension/brake/tyre hardpoints,mm/interfaces,Official datasheets and calculations,Handling/braking validation plan,HOLD,Chassis engineering,003;005,,TBD
+SCO-CAD-012,Electrical,Harness/connectors/fusing/grounding,schematic,Electrical architecture,Current/thermal/EMC review,HOLD,Electrical engineering,007;009,,TBD
+SCO-CAD-013,Water,20 cm exposure target and ingress zones,mm/requirements,Hazard and ingress study,Controlled test criteria; no safe-wading assumption,HOLD,Vehicle engineering,002;005,,Target only
+SCO-CAD-014,AI/sensing,Sensor mounts/FOV/cleaning/calibration,mm/deg,Exact sensor datasheets,No blind-zone claims without tests,HOLD,ADAS engineering,002,,Advisory only
+SCO-CAD-015,Manufacturing,Datums GD&T materials process inspection,drawings,DFMA and supplier evidence,Released drawing review,HOLD,Manufacturing engineering,002;005,,No manufacturing drawings
+SCO-CAD-016,Validation,Mass/CoG/stability/braking/thermal package,report,Controlled CAD and calculations,Independent review,HOLD,Verification engineering,002-015,,CAD blocked by inputs

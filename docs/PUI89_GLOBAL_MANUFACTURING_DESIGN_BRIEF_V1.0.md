@@ -13,7 +13,7 @@ Rider-first two-wheel step-through scooter concept with practical flat floorboar
 
 ## 2. Product envelope and dimensions
 
-**Preliminary step-through scooter envelope:** overall length 1,950–2,050 mm × handlebar width 700–760 mm × overall height 1,150–1,250 mm (unladen, on level ground). **Wheelbase study:** 1,350–1,420 mm. **Seat-height study:** 760–800 mm. **Ground-clearance study:** 150–180 mm at the defined reference point. **Payload target for engineering study:** 150 kg including rider, passenger and carried items; this is not a rated load and must be recalculated from frame fatigue, suspension, tyre, wheel, brake and stability analysis.
+**Selected nominal step-through scooter envelope:** overall length 2,000 mm × handlebar width 730 mm × overall height 1,200 mm (unladen, on level ground). **Curb-mass target:** 115–140 kg; **payload target:** 150–180 kg including rider, passenger and carried items; **gross-mass design range:** 280–320 kg. Each variant must reconcile curb mass + payload against the selected gross-mass rating. **Wheelbase study:** 1,350–1,420 mm. **Seat-height study:** 760–800 mm. **Ground-clearance study:** 150–180 mm at the defined reference point. These are not rated loads; frame fatigue, suspension, tyre, wheel, brake and stability analysis remain required.
 
 **Water exposure:** the previously discussed 200 mm flood/water depth is not a vehicle wading rating and must not be marketed as safe crossing ability. Define splash, standing-water and immersion boundaries separately for each electrical enclosure and market. Exact engine, mild-hybrid topology, mass, tyre sizes, braking, suspension travel and speed remain TBD.
 
